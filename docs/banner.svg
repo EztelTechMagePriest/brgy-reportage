@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="BrgyWatch: report a problem in your purok and follow it until it is resolved">
+  <style>
+    .sans { font-family: -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 64px; font-weight: 600; fill: #ededed; }
+    .accent { fill: #5b8def; }
+    .sub { font-size: 22px; fill: #a1a1a6; }
+    .meta { font-size: 15px; fill: #85858b; }
+    .cardTitle { font-size: 20px; font-weight: 600; fill: #ededed; }
+    .cardBody { font-size: 15px; fill: #a1a1a6; }
+    .status { font-size: 15px; fill: #a1a1a6; opacity: 0; animation: cycle 9s infinite; }
+    .s2 { animation-delay: 3s; }
+    .s3 { animation-delay: 6s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(6px); }
+      4%, 30% { opacity: 1; transform: translateY(0); }
+      34%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .rise { animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .d1 { animation-delay: 150ms; }
+    .d2 { animation-delay: 300ms; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .route { stroke-dasharray: 6 8; animation: march 1.6s linear infinite; }
+    @keyframes march { to { stroke-dashoffset: -28; } }
+    @media (prefers-reduced-motion: reduce) {
+      .status, .rise, .route { animation: none; }
+      .status.s1 { opacity: 1; }
+    }
+  </style>
+
+  <rect width="1200" height="360" rx="20" fill="#141415"/>
+
+  <!-- Purok map: faint street grid, the world the app lives in -->
+  <g stroke="#ededed" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200"/>
+    <path d="M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360"/>
+  </g>
+
+  <g class="sans">
+    <g class="rise">
+      <text x="72" y="150" class="title">Brgy<tspan class="accent">Watch</tspan></text>
+    </g>
+    <g class="rise d1">
+      <text x="72" y="196" class="sub">Report a problem in your purok and follow it</text>
+      <text x="72" y="226" class="sub">until the barangay resolves it</text>
+    </g>
+    <g class="rise d2">
+      <text x="72" y="284" class="meta">React Native · Expo SDK 58 · Resident and admin apps in one</text>
+    </g>
+
+    <!-- Route from the reporter's pin to the report card -->
+    <path class="route" d="M690 268 C 730 268, 740 180, 790 180" fill="none" stroke="#5b8def" stroke-opacity="0.6" stroke-width="2"/>
+    <g transform="translate(676 252)">
+      <path d="M14 0C6.3 0 0 6.1 0 13.7 0 24 14 36 14 36s14-12 14-22.3C28 6.1 21.7 0 14 0z" fill="#2563eb"/>
+      <circle cx="14" cy="13.5" r="5" fill="#141415"/>
+    </g>
+
+    <!-- Report card whose status moves through the real workflow -->
+    <g class="rise d1">
+      <rect x="790" y="96" width="340" height="190" rx="14" fill="#19191b" stroke="#ededed" stroke-opacity="0.08"/>
+      <text x="814" y="138" class="cardTitle">Broken Streetlight</text>
+      <text x="814" y="164" class="cardBody">Ana Cruz · Purok 3</text>
+      <text x="814" y="200" class="cardBody">Out for three nights near the</text>
+      <text x="814" y="222" class="cardBody">basketball court</text>
+      <line x1="814" y1="240" x2="1106" y2="240" stroke="#ededed" stroke-opacity="0.06"/>
+      <text x="814" y="266" class="meta">Basketball Court, Purok 3 · Dec 7, 10:55 PM</text>
+
+      <circle cx="1018" cy="133" r="5">
+        <animate attributeName="fill" values="#d97706;#d97706;#2563eb;#2563eb;#16a34a;#16a34a;#d97706" keyTimes="0;0.32;0.34;0.65;0.67;0.98;1" dur="9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1030" y="138" class="status s1">Pending</text>
+      <text x="1030" y="138" class="status s2">Ongoing</text>
+      <text x="1030" y="138" class="status s3">Resolved</text>
+    </g>
+  </g>
+</svg>
