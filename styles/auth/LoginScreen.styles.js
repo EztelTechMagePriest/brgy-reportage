@@ -1,0 +1,131 @@
+import { StyleSheet } from "react-native";
+
+export const loginScreenStyles = StyleSheet.create({
+  screen: {
+    flex: 1,
+    backgroundColor: "#0f0f10",
+  },
+  keyboardView: {
+    flex: 1,
+  },
+  safeArea: {
+    backgroundColor: "transparent",
+  },
+  content: {
+    flexGrow: 1,
+    justifyContent: "flex-start",
+    minHeight: "100%",
+    paddingTop: 32,
+    paddingBottom: 52,
+    paddingHorizontal: 16,
+    gap: 24,
+  },
+  headerBlock: {
+    alignItems: "center",
+    gap: 8,
+    paddingHorizontal: 20,
+  },
+  logo: {
+    width: 96,
+    height: 96,
+    marginBottom: 8,
+  },
+  title: {
+    fontSize: 28,
+    fontWeight: "600",
+    color: "#ededed",
+  },
+  subtitle: {
+    fontSize: 15,
+    color: "rgba(237, 237, 237, 0.96)",
+    textAlign: "center",
+    lineHeight: 22,
+    maxWidth: 280,
+  },
+  card: {
+    backgroundColor: "rgba(24, 24, 26, 0.68)",
+    borderRadius: 16,
+    padding: 20,
+    gap: 16,
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.12)",
+  },
+  forgotLink: {
+    color: "#8ab4ff",
+    fontSize: 13,
+    fontWeight: "500",
+    textAlign: "right",
+      },
+  submitError: {
+    color: "#fee2e2",
+    backgroundColor: "rgba(127, 29, 29, 0.28)",
+    borderRadius: 8,
+    paddingHorizontal: 12,
+    paddingVertical: 8,
+    fontSize: 13,
+    lineHeight: 18,
+    borderWidth: 1,
+    borderColor: "rgba(248, 113, 113, 0.42)",
+  },
+  rememberRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 12,
+    marginTop: -2,
+  },
+  rememberPressable: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 10,
+    paddingVertical: 4,
+    paddingRight: 10,
+  },
+  checkbox: {
+    width: 22,
+    height: 22,
+    borderRadius: 6,
+    borderWidth: 1,
+    borderColor: "rgba(255, 255, 255, 0.42)",
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: "rgba(255,255,255,0.04)",
+  },
+  checkboxChecked: {
+    backgroundColor: "#2563eb",
+    borderColor: "#2563eb",
+  },
+  rememberLabel: {
+    color: "rgba(237, 237, 237, 0.86)",
+    fontSize: 13,
+    fontWeight: "500",
+  },
+  footerRow: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    gap: 6,
+    marginTop: 4,
+  },
+  footerText: {
+    color: "rgba(237, 237, 237, 0.78)",
+    fontSize: 14,
+  },
+  footerLink: {
+    color: "#8ab4ff",
+    fontSize: 14,
+    fontWeight: "600",
+  },
+  secondaryAction: {
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 4,
+    marginTop: 0,
+  },
+  secondaryLink: {
+    color: "rgba(237, 237, 237, 0.76)",
+    fontSize: 13,
+    fontWeight: "500",
+    textAlign: "center",
+  },
+});

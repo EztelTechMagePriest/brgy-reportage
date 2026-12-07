@@ -1,0 +1,48 @@
+import { StyleSheet } from "react-native";
+
+export function createFormFieldStyles(theme) {
+  return StyleSheet.create({
+    wrapper: {
+      gap: 8,
+    },
+    label: {
+      color: theme.textMuted,
+      fontSize: 14,
+      fontWeight: "500",
+    },
+    input: {
+      backgroundColor: theme.inputBackground,
+      borderRadius: 10,
+      borderWidth: 1,
+      borderColor: theme.border,
+      paddingHorizontal: 14,
+      paddingVertical: 12,
+      color: theme.inputText,
+      fontSize: 15,
+    },
+    inputFocused: {
+      borderColor: theme.primary,
+    },
+    inputError: {
+      borderColor: theme.danger,
+    },
+    inputMultiline: {
+      minHeight: 112,
+    },
+    messageBox: {
+      backgroundColor: theme.mode === "dark" ? "rgba(248, 113, 113, 0.12)" : "#fef2f2",
+      borderRadius: 8,
+      borderWidth: 1,
+      borderColor: theme.mode === "dark" ? "rgba(252, 165, 165, 0.22)" : "#fecaca",
+      paddingHorizontal: 12,
+      paddingVertical: 9,
+      marginTop: 2,
+    },
+    errorText: {
+      color: theme.danger,
+      fontSize: 12,
+      lineHeight: 18,
+      fontWeight: "600",
+    },
+  });
+}
